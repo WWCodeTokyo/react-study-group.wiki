@@ -23,11 +23,15 @@ React.js is a frontend framework, so we'll mostly be focused on layout and conte
 - http://numbersapi.com/#42 🔢 
 - https://api.nasa.gov/index.html 🧑‍🚀 
 - https://www.brewerydb.com/ 🍺 
+- [Brewdog API](https://punkapi.com/documentation/v2) 🍻 
 - https://rapidapi.com/thecocktaildb/api/the-cocktail-db/ 🍸 
 - https://rapidapi.com/skyscanner/api/skyscanner-flight-search/ ✈️ 
 - https://rapidapi.com/apidojo/api/imdb8/ 🎥 
 - https://rapidapi.com/googlecloud/api/google-translate1/ 🌐 
 - https://rapidapi.com/Gramzivi/api/covid-19-data/ 🦠 
+- https://dog.ceo/dog-api/ 🐕 
+- https://kanye.rest/ 💿 
+
 
 
 
