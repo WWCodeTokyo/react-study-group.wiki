@@ -12,6 +12,7 @@
 
 React.js is a frontend framework, so we'll mostly be focused on layout and content, rather than backend. However, using an existing API to display data could be a creative starting point. You could also build a personal website, or remake a popular service in your own style.
 
+👉🏻 [Cool and Amusing APIs](https://github.com/WWCodeTokyo/react-study-group/wiki/Cool-and-Amusing-APIs)
 
 
 ## Study Materials for Beginners:
