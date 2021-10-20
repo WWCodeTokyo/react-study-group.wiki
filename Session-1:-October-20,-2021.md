@@ -34,5 +34,5 @@ React.js is a frontend framework, so we'll mostly be focused on layout and conte
 ## Setting Up Git
 
 - Intro to Git : https://github.com/WWCodeTokyo/intro-to-git-and-gitlab
-- You could use your own reporsitory or contribute to WWCodeTokyo/react-study-group (https://github.com/WWCodeTokyo/react-study-group)
-- Guide to generating SSH keys and using multiple keys: https://gist.github.com/aprilmintacpineda/f101bf5fd34f1e6664497cf4b9b9345f
+- You could use your own repository or contribute to WWCodeTokyo/react-study-group (https://github.com/WWCodeTokyo/react-study-group)
+- Guide to generating SSH keys and using multiple keys (for people using a work computer or with multiple accounts): https://gist.github.com/aprilmintacpineda/f101bf5fd34f1e6664497cf4b9b9345f
