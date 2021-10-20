@@ -14,6 +14,9 @@ React.js is a frontend framework, so we'll mostly be focused on layout and conte
 
 👉🏻 [Cool and Amusing APIs](https://github.com/WWCodeTokyo/react-study-group/wiki/Cool-and-Amusing-APIs)
 
+### Example project
+
+https://github.com/ann-kilzer/wadokei (hosted on GitHub)
 
 ## Study Materials 
 
