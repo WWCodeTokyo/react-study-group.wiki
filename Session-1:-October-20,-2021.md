@@ -15,11 +15,18 @@ React.js is a frontend framework, so we'll mostly be focused on layout and conte
 👉🏻 [Cool and Amusing APIs](https://github.com/WWCodeTokyo/react-study-group/wiki/Cool-and-Amusing-APIs)
 
 
-## Study Materials for Beginners:
+## Study Materials 
+
+### Beginners:
 - [Official Tutorial](https://reactjs.org/docs/getting-started.html)
 - [W3 Schools Materials](https://www.w3schools.com/react/default.asp)
 - [Microsoft React Tutorial](https://docs.microsoft.com/en-us/learn/modules/react-get-started/)
 - [Free Code Camp Tutorial](https://www.freecodecamp.org/news/react-beginner-handbook/)
 
+### Intermediate & Advanced
+- https://reactjs.org/docs/getting-started.html#thinking-in-react
+-  https://reactjs.org/docs/getting-started.html#advanced-concepts
+
 ## Tools for Starting a New Project
 - [Create-React-App](https://create-react-app.dev/)
+- https://reactjs.org/docs/hello-world.html
