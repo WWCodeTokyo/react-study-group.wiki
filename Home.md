@@ -9,7 +9,9 @@ Welcome to the react-study-group wiki!
 
 ## Goal: Build a portfolio project
 
-* [Member Projects](https://github.com/WWCodeTokyo/react-study-group/wiki/Member-Projects)
+See our [Member Projects](https://github.com/WWCodeTokyo/react-study-group/wiki/Member-Projects) here, or reach out if you'd like yours added! Please focus on the **React** content for this study group rather than building elaborate backends. If you need some project inspiration, take a look at these [fun and amusing APIs](https://github.com/WWCodeTokyo/react-study-group/wiki/Cool-and-Amusing-APIs).
+
+
 * Intro to Git : https://github.com/WWCodeTokyo/intro-to-git-and-gitlab
 * [How to Create a GitHub Repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
 * [Create React App](https://create-react-app.dev/)
