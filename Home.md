@@ -1,3 +1,17 @@
 Welcome to the react-study-group wiki!
 
-[Session 1](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-1:-October-20,-2021)
+## Session Notes
+[Session 1: 21/10/20](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-1:-October-20,-2021) Basic Study Materials and overview
+[Session 2: 21/11/4](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-2:-November-4,-2021) Basic Study Materials, continue project setup
+[Session 3: 21/11/18](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-3:-November-18,-2021) Guest Speaker???
+Session 4: 21/12/2
+Session 5: 21/12/23
+
+## Goal: Build a portfolio project
+
+* [Member Projects](https://github.com/WWCodeTokyo/react-study-group/wiki/Member-Projects)
+* Intro to Git : https://github.com/WWCodeTokyo/intro-to-git-and-gitlab
+* [How to Create a GitHub Repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
+* [Create React App](https://create-react-app.dev/)
+* [Hosting](https://github.com/WWCodeTokyo/react-study-group/wiki/How-to-host-your-project)
+
