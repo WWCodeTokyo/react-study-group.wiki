@@ -1,4 +1,4 @@
-Welcome to the react-study-group wiki!
+Welcome to the react-study-group wiki! This is part of the [Women Who Code Tokyo](https://www.meetup.com/Women-Who-Code-Tokyo) ReactJS study series.
 
 ## Session Notes
 * [Session 1: 21/10/20](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-1:-October-20,-2021) Basic Study Materials and overview
