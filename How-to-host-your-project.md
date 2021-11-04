@@ -8,7 +8,7 @@ _Best for: Static sites, e.g. bundled html / js / cs_
 https://dev.to/yuribenjamin/how-to-deploy-react-app-in-github-pages-2a1f
 
 ## Heroku
-_Best for: _
+_Best for: good custom domain names_
 
 https://www.geeksforgeeks.org/how-to-deploy-react-app-to-heroku/
 
