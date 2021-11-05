@@ -5,7 +5,7 @@ Welcome to the react-study-group wiki! This is part of the [Women Who Code Tokyo
 * [Session 2: 21/11/4](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-2:-November-4,-2021) Basic Study Materials, continue project setup
 * [Session 3: 21/11/18](https://github.com/WWCodeTokyo/react-study-group/wiki/Session-3:-November-18,-2021) Guest Speaker???
 * Session 4: 21/12/2
-* Session 5: 21/12/23
+* Session 5: 21/12/16
 
 ## Goal: Build a portfolio project
 
