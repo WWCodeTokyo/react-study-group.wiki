@@ -14,6 +14,8 @@ See our [Member Projects](https://github.com/WWCodeTokyo/react-study-group/wiki/
 
 * Intro to Git : https://github.com/WWCodeTokyo/intro-to-git-and-gitlab
 * [How to Create a GitHub Repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
-* [Create React App](https://create-react-app.dev/)
+* Starting a project from scratch:
+  - [Create React App](https://create-react-app.dev/)
+  - [Next.js](https://nextjs.org/docs/getting-started)
 * [Hosting](https://github.com/WWCodeTokyo/react-study-group/wiki/How-to-host-your-project)
 
