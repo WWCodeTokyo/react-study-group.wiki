@@ -33,6 +33,7 @@ https://github.com/ann-kilzer/wadokei (hosted on GitHub)
 ## Tools for Starting a New Project
 - [Create-React-App](https://create-react-app.dev/)
 - https://reactjs.org/docs/hello-world.html
+- https://nextjs.org/docs/getting-started
 
 ## Setting Up Git
 
