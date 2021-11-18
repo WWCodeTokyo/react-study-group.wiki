@@ -17,6 +17,7 @@ Further Reading:
 
 ### What is the difference
 I will show how to convert a class component to a functional component, so you can see the difference between them.
+https://codesandbox.io/s/cocky-bogdan-d7bft?file=/src/App.js
 
 ### Which one to use
 For most cases, I recommend using functional components because
