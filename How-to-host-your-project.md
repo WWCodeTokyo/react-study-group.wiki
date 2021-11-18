@@ -21,7 +21,7 @@ https://www.freecodecamp.org/news/how-to-deploy-a-react-application-to-netlify-3
 
 ## What is the Client Server Model?
 
-https://www.geeksforgeeks.org/client-server-model/
+The [Client Server model](https://github.com/WWCodeTokyo/react-study-group/wiki/The-Client-Server-Model) is the basis of all websites! Please read our documentation to learn more.
 
 ## How do websites work?
 
