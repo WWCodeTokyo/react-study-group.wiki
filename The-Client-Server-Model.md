@@ -23,6 +23,7 @@ In our study session we are mainly focused on the Frontend, but depending on wha
 ### Read more:
 - https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview
 - https://en.wikipedia.org/wiki/Client%E2%80%93server_model
+- https://www.geeksforgeeks.org/client-server-model/
 - https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 
 
