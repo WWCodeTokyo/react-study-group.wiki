@@ -12,8 +12,8 @@ The release of [React 16.8](https://reactjs.org/docs/hooks-intro.html) in 2019 c
 
 Further Reading:
 - [Hooks at a Glance](https://reactjs.org/docs/hooks-overview.html)
-- [Rect component lifeCycle diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
-- [Rect component lifeCycle methods](https://reactjs.org/docs/react-component.html#the-component-lifecycle)
+- [React component lifeCycle diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
+- [React component lifeCycle methods](https://reactjs.org/docs/react-component.html#the-component-lifecycle)
 
 ### What is the difference
 I will show how to convert a class component to a functional component, so you can see the difference between them.
