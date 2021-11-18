@@ -42,4 +42,6 @@ https://reactjs.org/docs/hooks-faq.html#do-hooks-cover-all-use-cases-for-classes
 
 ## Study Hour:
 
+https://github.com/WWCodeTokyo/react-study-group/wiki/The-Client-Server-Model
+
 
