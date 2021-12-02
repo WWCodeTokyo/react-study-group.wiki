@@ -2,6 +2,8 @@ Continue working on projects
 
 We had some new joiners and reviewed past study material and talked about project ideas.
 
+Ann worked on [Lists and Keys](https://reactjs.org/docs/lists-and-keys.html)
+
 
 The next Study session will be on Tuesday, December 14.
 
