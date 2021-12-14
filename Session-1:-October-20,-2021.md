@@ -25,6 +25,7 @@ https://github.com/ann-kilzer/wadokei (hosted on GitHub)
 - [W3 Schools Materials](https://www.w3schools.com/react/default.asp)
 - [Microsoft React Tutorial](https://docs.microsoft.com/en-us/learn/modules/react-get-started/)
 - [Free Code Camp Tutorial](https://www.freecodecamp.org/news/react-beginner-handbook/)
+- [Scrimba React Course](https://scrimba.com/learn/learnreact)
 
 ### Intermediate & Advanced 👑 
 - https://reactjs.org/docs/getting-started.html#thinking-in-react
